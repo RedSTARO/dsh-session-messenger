@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <title>Session messenger</title>
+  <g stroke="#6484bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 8H10a2.5 2.5 0 0 0-2.5 2.5v6A2.5 2.5 0 0 0 10 19h.5v3.5L15 19h1"/>
+    <path d="M16 15.5A2.5 2.5 0 0 1 18.5 13H26a2.5 2.5 0 0 1 2.5 2.5V23a2.5 2.5 0 0 1-2.5 2.5h-.5V29L21 25.5h-2.5A2.5 2.5 0 0 1 16 23z"/>
+    <path d="M20 19.25h4.5"/>
+  </g>
+</svg>

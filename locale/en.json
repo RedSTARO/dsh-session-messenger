@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session messenger",
+    "description": "Let agents in independent sessions exchange messages. Discovery stays in the current workspace. To send across workspaces, paste the recipient’s full session ID in your current turn. The sessions don’t need matching permissions. Text can resume a session and start a model turn; no history is forwarded automatically. Disabling the plugin stops new sends but keeps queued and logged messages."
+  }
+}
